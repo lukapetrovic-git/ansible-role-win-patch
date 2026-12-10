@@ -94,6 +94,6 @@
         reboot_timeout: "{{ win_patch_reboot_timeout }}"
         test_command: "{{ win_patch_reboot_test_command }}"
         post_reboot_delay: "{{ win_patch_post_reboot_delay }}"
-      when: 
+      when:
         - win_updates_result.reboot_required | bool
         - win_patch_reboot_after_if_required | bool
