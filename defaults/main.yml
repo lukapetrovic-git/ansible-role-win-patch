@@ -23,6 +23,9 @@ win_patch_registry_options:
 # Check if there is a reboot pending and reboot BEFORE starting updates
 win_patch_reboot_before_if_required: true
 
+# Reboot if required AFTER installing updates
+win_patch_reboot_after_if_required: true
+
 # Reboot timeout in seconds (time to wait for the node to be available again)
 win_patch_reboot_timeout: 3600
 
