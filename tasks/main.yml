@@ -59,8 +59,8 @@
         reboot_timeout: "{{ win_patch_reboot_timeout }}"
         test_command: "{{ win_patch_reboot_test_command }}"
       when:
-        - win_reboot_required.output[0] | bool
         - win_patch_reboot_before_if_required | bool
+        - win_reboot_required.output[0] | bool
 
     - name: Install updates
       block:
